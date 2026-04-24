@@ -848,7 +848,7 @@
       "0": [
         {
           "frameIndex": 0,
-          "resourceName": "Harden.m4a",
+          "resourceName": "Harden.mp3",
           "volume": 80,
           "pitch": 100,
           "eventType": "AnimTimedSoundEvent"
@@ -1707,7 +1707,7 @@
       "0": [
         {
           "frameIndex": 0,
-          "resourceName": "Harden.m4a",
+          "resourceName": "Harden.mp3",
           "volume": 80,
           "pitch": 100,
           "eventType": "AnimTimedSoundEvent"
