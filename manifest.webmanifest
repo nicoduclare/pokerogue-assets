@@ -1,7 +1,7 @@
 {
-  "name": "PokéRogue",
-  "short_name": "PokéRogue",
-  "description": "A Pokémon fangame heavily inspired by the roguelite genre. Battle endlessly while gathering stacking items, exploring many different biomes, and reaching Pokémon stats you never thought possible.",
+  "name": "Mogger Mon",
+  "short_name": "Mogger Mon",
+  "description": "Mogger Mon is a browser roguelite monster battler playable standalone or inside TempaiTown.",
   "scope": "/",
   "start_url": "/",
   "display": "fullscreen",
